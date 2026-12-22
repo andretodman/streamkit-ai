@@ -80,7 +80,7 @@ Or install the [plugin](#claude-code-plugin) to get the skills too.
 <td valign="top">
 
 ### Cursor / VS Code
-One click: **[Add to Cursor](https://streamkit.pubfuse.com/mcp#cursor)** · **[Add to VS Code](https://streamkit.pubfuse.com/mcp#vscode)**
+One click: the **Add to Cursor** and **Add to VS Code** buttons on [streamkit.pubfuse.com/mcp](https://streamkit.pubfuse.com/mcp).
 
 Or copy [`examples/cursor/mcp.json`](examples/cursor/mcp.json) / [`examples/vscode/mcp.json`](examples/vscode/mcp.json).
 
