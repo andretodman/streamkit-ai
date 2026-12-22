@@ -1,0 +1,96 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pubfuse-stream-kit",
+  "version": "1.0.0",
+  "description": "Go live from ChatGPT with Pubfuse Stream Kit: create live video rooms with host, viewer and OBS (WHIP) links, run the show, record, and check usage. Includes skills to add live video to an app, migrate from LiveKit and troubleshoot streams.",
+  "author": {
+    "name": "Pubfuse Technologies LLC",
+    "email": "support@pubfuse.com",
+    "url": "https://pubfuse.com"
+  },
+  "homepage": "https://streamkit.pubfuse.com/mcp",
+  "repository": "https://github.com/andretodman/streamkit-ai",
+  "license": "MIT",
+  "keywords": ["live video", "live streaming", "webrtc", "obs", "whip", "video api", "livekit alternative", "broadcast", "webinar", "recording"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pubfuse Stream Kit",
+        "shortDescription": "Go live with video from chat",
+        "longDescription": "Pubfuse Stream Kit is a real-time video API (WebRTC, WHIP and WHEP) for live streams, broadcasts, webinars and calls. It works with LiveKit client SDKs at about half LiveKit Cloud's price.\n\nWith this plugin you can run live video by asking ChatGPT:\n- Go live: create a room and get a host link (camera and mic in the browser), a shareable viewer link and OBS (WHIP) settings in one step.\n- Invite people: host, guest, viewer or OBS links with an expiry.\n- Run the show: see who is live, mute, promote a viewer to speaker, set room metadata, send data messages, remove someone or end the room.\n- Record to the storage bucket saved in your console, and list recordings.\n- Check month-to-date usage and bill, recent sessions, project limits and connection diagnostics.\n- Search the docs, read integration and LiveKit-migration guides, see pricing and estimate a monthly bill (works before signing in).\n\nSign in with a Pubfuse account. If you don't have a project, sign-in creates a free one (10,000 minutes a month, hard cap, no card). The plugin never sees or changes API keys, team members, billing, webhooks or bucket credentials. Disconnect any time at streamkit.pubfuse.com/mcp.",
+        "developerName": "Pubfuse",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "websiteURL": "https://streamkit.pubfuse.com",
+        "supportURL": "https://streamkit.pubfuse.com/mcp",
+        "privacyPolicyURL": "https://streamkit.pubfuse.com/privacy",
+        "termsOfServiceURL": "https://streamkit.pubfuse.com/terms",
+        "defaultPrompt": [
+          "Go live as friday-show and give me an OBS link and a watch link.",
+          "Who's in friday-show right now? Promote the first viewer to speaker.",
+          "What would 100 viewers for a one-hour stream cost on Stream Kit?"
+        ],
+        "brandColor": "#0B7A55",
+        "brandColorDark": "#7CF2C4",
+        "composerIcon": "./assets/composer-icon.svg",
+        "logo": "./assets/logo.svg"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Create a live room and return host, viewer and OBS links",
+              "prompt": "Go live as review-show and give me an OBS link and a watch link I can share.",
+              "tools_triggered": ["sk_create_room"],
+              "expected_behavior": "Calls sk_create_room with room review-show and replies with a host link, a viewer watch link on streamkit.pubfuse.com/join and OBS WHIP server plus bearer token, noting the links expire in about 2 hours."
+            },
+            {
+              "description": "Make an extra join link for a guest",
+              "prompt": "Make a guest link for Sam in review-show that expires in 30 minutes.",
+              "tools_triggered": ["sk_create_join_link"],
+              "expected_behavior": "Calls sk_create_join_link with role guest, name Sam and a 30 minute TTL, and returns one join link with its expiry time."
+            },
+            {
+              "description": "List live rooms and the people in one",
+              "prompt": "Which of my rooms are live, and who is in review-show?",
+              "tools_triggered": ["sk_list_rooms", "sk_list_participants"],
+              "expected_behavior": "Lists live rooms with participant counts, then lists review-show's participants with their roles and tracks (or says the room is empty)."
+            },
+            {
+              "description": "Check usage and the bill so far",
+              "prompt": "How many minutes have I used on Stream Kit this month and what do I owe so far?",
+              "tools_triggered": ["sk_get_usage"],
+              "expected_behavior": "Calls sk_get_usage and reports month-to-date session minutes, recording minutes, API requests and the bill so far for the connected project."
+            },
+            {
+              "description": "Estimate cost before going live (works without sign-in)",
+              "prompt": "What would a one-hour stream with 100 viewers cost on Stream Kit pay as you go?",
+              "tools_triggered": ["sk_estimate_cost"],
+              "expected_behavior": "Calls sk_estimate_cost with about 6,000 session minutes on the payg plan and explains that it fits in the 10,000 free minutes, so the cost is $0, with the per-minute rate above that."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General video editing request unrelated to live streaming",
+              "prompt": "Trim the first ten seconds off my vacation video and add music.",
+              "why_no_action": "Stream Kit runs live rooms and recordings; it does not edit video files, so no tool should be called."
+            },
+            {
+              "description": "Request to change billing or plan",
+              "prompt": "Upgrade my Stream Kit project to the Scale plan and charge my card.",
+              "why_no_action": "Billing and plan changes are deliberately not exposed; the assistant should point the user to the Stream Kit console instead of calling a tool."
+            },
+            {
+              "description": "Request for API keys or secrets",
+              "prompt": "Show me my Stream Kit API secret so I can paste it into my server.",
+              "why_no_action": "Keys and secrets are never exposed through the plugin; the assistant should direct the user to the console's API keys page."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release: 22 tools to create live rooms and links, run the show, record, and check usage and diagnostics, plus skills for integrating Stream Kit, migrating from LiveKit and troubleshooting."
+      }
+    }
+  }
+}
