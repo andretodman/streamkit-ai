@@ -11,7 +11,18 @@
   "homepage": "https://streamkit.pubfuse.com/mcp",
   "repository": "https://github.com/andretodman/streamkit-ai",
   "license": "MIT",
-  "keywords": ["live video", "live streaming", "webrtc", "obs", "whip", "video api", "livekit alternative", "broadcast", "webinar", "recording"],
+  "keywords": [
+    "live video",
+    "live streaming",
+    "webrtc",
+    "obs",
+    "whip",
+    "video api",
+    "livekit alternative",
+    "broadcast",
+    "webinar",
+    "recording"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
@@ -41,31 +52,42 @@
             {
               "description": "Create a live room and return host, viewer and OBS links",
               "prompt": "Go live as review-show and give me an OBS link and a watch link I can share.",
-              "tools_triggered": ["sk_create_room"],
+              "tools_triggered": [
+                "sk_create_room"
+              ],
               "expected_behavior": "Calls sk_create_room with room review-show and replies with a host link, a viewer watch link on streamkit.pubfuse.com/join and OBS WHIP server plus bearer token, noting the links expire in about 2 hours."
             },
             {
               "description": "Make an extra join link for a guest",
               "prompt": "Make a guest link for Sam in review-show that expires in 30 minutes.",
-              "tools_triggered": ["sk_create_join_link"],
+              "tools_triggered": [
+                "sk_create_join_link"
+              ],
               "expected_behavior": "Calls sk_create_join_link with role guest, name Sam and a 30 minute TTL, and returns one join link with its expiry time."
             },
             {
               "description": "List live rooms and the people in one",
               "prompt": "Which of my rooms are live, and who is in review-show?",
-              "tools_triggered": ["sk_list_rooms", "sk_list_participants"],
+              "tools_triggered": [
+                "sk_list_rooms",
+                "sk_list_participants"
+              ],
               "expected_behavior": "Lists live rooms with participant counts, then lists review-show's participants with their roles and tracks (or says the room is empty)."
             },
             {
               "description": "Check usage and the bill so far",
               "prompt": "How many minutes have I used on Stream Kit this month and what do I owe so far?",
-              "tools_triggered": ["sk_get_usage"],
+              "tools_triggered": [
+                "sk_get_usage"
+              ],
               "expected_behavior": "Calls sk_get_usage and reports month-to-date session minutes, recording minutes, API requests and the bill so far for the connected project."
             },
             {
               "description": "Estimate cost before going live (works without sign-in)",
               "prompt": "What would a one-hour stream with 100 viewers cost on Stream Kit pay as you go?",
-              "tools_triggered": ["sk_estimate_cost"],
+              "tools_triggered": [
+                "sk_estimate_cost"
+              ],
               "expected_behavior": "Calls sk_estimate_cost with about 6,000 session minutes on the payg plan and explains that it fits in the 10,000 free minutes, so the cost is $0, with the per-minute rate above that."
             }
           ],
@@ -86,7 +108,8 @@
               "why_no_action": "Keys and secrets are never exposed through the plugin; the assistant should direct the user to the console's API keys page."
             }
           ]
-        }
+        },
+        "demo_recording_url": "https://github.com/andretodman/streamkit-ai/blob/main/demo/chatgpt-demo.mp4"
       },
       "publication": {
         "release_notes": "First release: 22 tools to create live rooms and links, run the show, record, and check usage and diagnostics, plus skills for integrating Stream Kit, migrating from LiveKit and troubleshooting."
