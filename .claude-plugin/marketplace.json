@@ -1,0 +1,28 @@
+{
+  "name": "pubfuse",
+  "owner": {
+    "name": "Pubfuse",
+    "email": "support@pubfuse.com"
+  },
+  "metadata": {
+    "description": "Pubfuse developer plugins"
+  },
+  "plugins": [
+    {
+      "name": "streamkit",
+      "source": "./plugins/streamkit",
+      "description": "Pubfuse Stream Kit live video: AI connector (MCP) plus skills to integrate, migrate from LiveKit and troubleshoot.",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": [
+        "webrtc",
+        "live video",
+        "streaming",
+        "livekit alternative",
+        "obs",
+        "whip",
+        "mcp"
+      ]
+    }
+  ]
+}

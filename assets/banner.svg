@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="t d">
+  <title id="t">Pubfuse Stream Kit AI connector</title>
+  <desc id="d">Go live from Claude, ChatGPT or Cursor. One prompt creates a live room with host, viewer and OBS links.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0c10"/>
+      <stop offset="1" stop-color="#121722"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#7cf2c4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7cf2c4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="live" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3a4a"/>
+      <stop offset="1" stop-color="#2b1f45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="560" fill="url(#bg)"/>
+  <rect width="1280" height="560" fill="url(#glow)"/>
+  <g fill="none" stroke="#1e2430" stroke-width="1">
+    <path d="M0 140H1280M0 280H1280M0 420H1280M213 0V560M426 0V560M640 0V560M853 0V560M1066 0V560"/>
+  </g>
+
+  <!-- logo + wordmark -->
+  <g transform="translate(72 70)">
+    <rect width="48" height="48" rx="12" fill="#7cf2c4"/>
+    <path d="M13.5 15.75l10.5-5.25 10.5 5.25v16.5l-10.5 5.25-10.5-5.25z" fill="none" stroke="#0b0c10" stroke-width="3.3" stroke-linejoin="round"/>
+    <circle cx="24" cy="24" r="4.5" fill="#0b0c10"/>
+    <text x="64" y="23" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#eef0f4">Stream Kit</text>
+    <text x="64" y="44" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#a3a9b7">by Pubfuse · AI connector (MCP)</text>
+  </g>
+
+  <!-- headline -->
+  <text x="72" y="222" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#eef0f4">Go live from your AI.</text>
+  <text x="72" y="286" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#7cf2c4">Claude · ChatGPT · Cursor · VS Code</text>
+  <text x="72" y="340" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#a3a9b7">One prompt creates a live room with host, viewer and OBS links.</text>
+  <text x="72" y="370" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#a3a9b7">Then record, mute, promote and ask what it cost.</text>
+  <g transform="translate(72 412)" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+    <rect width="198" height="42" rx="21" fill="#7cf2c4"/>
+    <text x="99" y="27" text-anchor="middle" fill="#0b0c10">20 tools · OAuth sign-in</text>
+    <rect x="214" width="232" height="42" rx="21" fill="none" stroke="#2a2e39"/>
+    <text x="330" y="27" text-anchor="middle" fill="#eef0f4">Half the price of LiveKit</text>
+    <rect x="462" width="176" height="42" rx="21" fill="none" stroke="#2a2e39"/>
+    <text x="550" y="27" text-anchor="middle" fill="#eef0f4">WebRTC · WHIP</text>
+  </g>
+
+  <!-- chat card -->
+  <g transform="translate(760 72)" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect width="452" height="416" rx="20" fill="#14161c" stroke="#2a2e39"/>
+    <circle cx="26" cy="26" r="6" fill="#ff6b6b"/><circle cx="46" cy="26" r="6" fill="#f5c451"/><circle cx="66" cy="26" r="6" fill="#7cf2c4"/>
+    <rect x="128" y="54" width="300" height="58" rx="14" fill="#1f2a3a"/>
+    <text x="146" y="78" font-size="15" fill="#eef0f4">Go live as friday-show. Give me</text>
+    <text x="146" y="98" font-size="15" fill="#eef0f4">an OBS link and a watch link.</text>
+    <rect x="24" y="128" width="330" height="26" rx="8" fill="#0f1a17" stroke="#7cf2c4" stroke-opacity="0.5"/>
+    <text x="38" y="146" font-size="13" fill="#7cf2c4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">⚙ sk_create_room("friday-show")</text>
+    <rect x="24" y="166" width="404" height="226" rx="14" fill="#1b1e26"/>
+    <rect x="40" y="182" width="372" height="132" rx="10" fill="url(#live)"/>
+    <rect x="52" y="194" width="52" height="22" rx="6" fill="#ff4d5e"/>
+    <text x="78" y="210" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">LIVE</text>
+    <circle cx="226" cy="248" r="26" fill="#eef0f4" fill-opacity="0.9"/>
+    <path d="M218 235v26l22-13z" fill="#14161c"/>
+    <text x="40" y="340" font-size="14" fill="#eef0f4">✓ Host link   ✓ Watch link   ✓ OBS (WHIP)</text>
+    <text x="40" y="366" font-size="13" fill="#a3a9b7">streamkit.pubfuse.com/join#…  · expires in 2 h</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.pubfuse/streamkit",
+  "title": "Pubfuse Stream Kit: Live Video & Streaming (WebRTC, OBS, WHIP)",
+  "description": "Go live from your AI: create live video rooms, host/viewer/OBS links, record, mute, usage.",
+  "version": "1.0.0",
+  "websiteUrl": "https://streamkit.pubfuse.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://streamkit.pubfuse.com/api/sk/mcp/connect"
+    }
+  ]
+}

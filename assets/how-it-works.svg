@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+  <title id="t">How the Stream Kit AI connector works</title>
+  <desc id="d">Your AI app calls the Stream Kit MCP server, which drives the Stream Kit WebRTC network; hosts, viewers and OBS join with the links it returns.</desc>
+  <rect width="1280" height="300" rx="20" fill="#0b0c10"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7cf2c4"/></marker>
+  </defs>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(40 60)">
+      <rect width="250" height="180" rx="16" fill="#14161c" stroke="#2a2e39"/>
+      <text x="125" y="48" font-size="20" font-weight="700" fill="#eef0f4">Your AI app</text>
+      <text x="125" y="82" font-size="15" fill="#a3a9b7">Claude · ChatGPT</text>
+      <text x="125" y="106" font-size="15" fill="#a3a9b7">Cursor · VS Code</text>
+      <text x="125" y="146" font-size="14" fill="#7cf2c4">“go live as friday-show”</text>
+    </g>
+    <path d="M300 150H372" stroke="#7cf2c4" stroke-width="3" marker-end="url(#a)"/>
+    <text x="336" y="136" font-size="12" fill="#a3a9b7">MCP</text>
+    <g transform="translate(384 60)">
+      <rect width="250" height="180" rx="16" fill="#14161c" stroke="#7cf2c4"/>
+      <text x="125" y="48" font-size="20" font-weight="700" fill="#eef0f4">Stream Kit connector</text>
+      <text x="125" y="82" font-size="15" fill="#a3a9b7">20 tools · OAuth sign-in</text>
+      <text x="125" y="106" font-size="15" fill="#a3a9b7">or project key</text>
+      <text x="125" y="146" font-size="13" fill="#7cf2c4" font-family="ui-monospace, Menlo, monospace">/api/sk/mcp/connect</text>
+    </g>
+    <path d="M644 150H716" stroke="#7cf2c4" stroke-width="3" marker-end="url(#a)"/>
+    <text x="680" y="136" font-size="12" fill="#a3a9b7">REST</text>
+    <g transform="translate(728 60)">
+      <rect width="250" height="180" rx="16" fill="#14161c" stroke="#2a2e39"/>
+      <text x="125" y="48" font-size="20" font-weight="700" fill="#eef0f4">Stream Kit network</text>
+      <text x="125" y="82" font-size="15" fill="#a3a9b7">WebRTC SFU · TURN</text>
+      <text x="125" y="106" font-size="15" fill="#a3a9b7">WHIP · WHEP · recording</text>
+      <text x="125" y="146" font-size="14" fill="#7cf2c4">rooms, tokens, usage</text>
+    </g>
+    <path d="M988 150H1060" stroke="#7cf2c4" stroke-width="3" marker-end="url(#a)"/>
+    <text x="1024" y="136" font-size="12" fill="#a3a9b7">links</text>
+    <g transform="translate(1072 60)">
+      <rect width="168" height="180" rx="16" fill="#14161c" stroke="#2a2e39"/>
+      <text x="84" y="48" font-size="20" font-weight="700" fill="#eef0f4">People</text>
+      <text x="84" y="86" font-size="15" fill="#a3a9b7">Host (browser)</text>
+      <text x="84" y="112" font-size="15" fill="#a3a9b7">Viewers</text>
+      <text x="84" y="138" font-size="15" fill="#a3a9b7">OBS encoder</text>
+    </g>
+  </g>
+</svg>

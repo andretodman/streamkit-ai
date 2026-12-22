@@ -1,0 +1,16 @@
+{
+  "name": "streamkit",
+  "version": "1.0.0",
+  "description": "Go live from Claude Code: Pubfuse Stream Kit AI connector (create rooms, links, record, mute, usage) and skills to add live video to an app, migrate from LiveKit and troubleshoot.",
+  "author": {
+    "name": "Pubfuse",
+    "email": "support@pubfuse.com"
+  },
+  "homepage": "https://streamkit.pubfuse.com/mcp",
+  "keywords": [
+    "webrtc",
+    "live video",
+    "streaming",
+    "mcp"
+  ]
+}

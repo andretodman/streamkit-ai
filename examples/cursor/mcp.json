@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "streamkit": {
+      "url": "https://streamkit.pubfuse.com/api/sk/mcp/connect"
+    }
+  }
+}
