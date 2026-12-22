@@ -18,7 +18,7 @@
     <g transform="translate(384 60)">
       <rect width="250" height="180" rx="16" fill="#14161c" stroke="#7cf2c4"/>
       <text x="125" y="48" font-size="20" font-weight="700" fill="#eef0f4">Stream Kit connector</text>
-      <text x="125" y="82" font-size="15" fill="#a3a9b7">20 tools · OAuth sign-in</text>
+      <text x="125" y="82" font-size="15" fill="#a3a9b7">22 tools · OAuth sign-in</text>
       <text x="125" y="106" font-size="15" fill="#a3a9b7">or project key</text>
       <text x="125" y="146" font-size="13" fill="#7cf2c4" font-family="ui-monospace, Menlo, monospace">/api/sk/mcp/connect</text>
     </g>

@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img alt="Tools" src="https://img.shields.io/badge/tools-20-eef0f4?labelColor=14161c">
+  <img alt="Tools" src="https://img.shields.io/badge/tools-22-eef0f4?labelColor=14161c">
   <img alt="Auth" src="https://img.shields.io/badge/auth-OAuth%202.1%20%2B%20PKCE-eef0f4?labelColor=14161c">
   <img alt="Transport" src="https://img.shields.io/badge/transport-Streamable%20HTTP-eef0f4?labelColor=14161c">
   <img alt="Protocols" src="https://img.shields.io/badge/media-WebRTC%20%C2%B7%20WHIP%20%C2%B7%20WHEP-eef0f4?labelColor=14161c">
@@ -28,7 +28,7 @@
 <p align="center">
   <a href="#connect-in-30-seconds">Connect</a> ·
   <a href="#what-you-can-say">Prompts</a> ·
-  <a href="#the-20-tools">Tools</a> ·
+  <a href="#the-22-tools">Tools</a> ·
   <a href="#claude-code-plugin">Claude Code plugin</a> ·
   <a href="#pricing">Pricing</a> ·
   <a href="#why-stream-kit">Why Stream Kit</a> ·
@@ -108,7 +108,7 @@ Prefer a project key over OAuth (CI, agents, scripts)? Use `https://streamkit.pu
 
 Built-in prompts: `go_live`, `add_live_video_to_my_app`, `migrate_from_livekit`, `why_is_my_stream_failing`.
 
-## The 20 tools
+## The 22 tools
 
 Every tool carries MCP annotations (`readOnlyHint`, `destructiveHint`, `idempotentHint`), so your AI app asks before anything destructive.
 
@@ -162,7 +162,7 @@ Full details and a calculator: **[streamkit.pubfuse.com/pricing](https://streamk
 |---|---|---|---|---|
 | Video minute (pay as you go) | **$0.00025** | $0.0005 | ~$0.004 | ~$0.004 |
 | Free every month | 10k min | Build plan | 10k min | some |
-| Run it from Claude / ChatGPT with OAuth sign-in | **✓ 20 tools** | – | – | – |
+| Run it from Claude / ChatGPT with OAuth sign-in | **✓ 22 tools** | – | – | – |
 | LiveKit client SDK compatible | ✓ | ✓ | – | – |
 | OBS via WHIP, no extra service | ✓ | ingress add-on | – | – |
 | Enterprise without a sales call | ✓ $599 | contact sales | contact sales | contact sales |

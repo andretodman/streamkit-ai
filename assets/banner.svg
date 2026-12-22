@@ -37,7 +37,7 @@
   <text x="72" y="370" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#a3a9b7">Then record, mute, promote and ask what it cost.</text>
   <g transform="translate(72 412)" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
     <rect width="198" height="42" rx="21" fill="#7cf2c4"/>
-    <text x="99" y="27" text-anchor="middle" fill="#0b0c10">20 tools · OAuth sign-in</text>
+    <text x="99" y="27" text-anchor="middle" fill="#0b0c10">22 tools · OAuth sign-in</text>
     <rect x="214" width="232" height="42" rx="21" fill="none" stroke="#2a2e39"/>
     <text x="330" y="27" text-anchor="middle" fill="#eef0f4">Half the price of LiveKit</text>
     <rect x="462" width="176" height="42" rx="21" fill="none" stroke="#2a2e39"/>
