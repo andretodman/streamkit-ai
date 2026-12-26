@@ -48,20 +48,22 @@ Site: https://streamkit.pubfuse.com · Docs: https://streamkit.pubfuse.com/docs 
    await room.enableCameraAndMicrophone(); // only for publishers
    ```
    Other methods: `startScreenShare()`, `stopScreenShare()`, `publishTrack(track, source)`, `unpublishTrack(track)`, `diagnostics()`, `disconnect()`.
-3. **iOS (Swift).** SPM package `https://github.com/andretodman/PubfuseStreamingSDKIOS`, product `PubfuseSDK`, iOS 15+.
+3. **iOS (Swift).** SPM package `https://github.com/andretodman/streamkit-ios`, product `PubfuseStreamKit`, iOS 15+.
    ```swift
-   import PubfuseSDK
+   import PubfuseStreamKit
    let room = PFStreamKitRoom()
-   try await room.join(serverUrl: url, token: token, publish: true)
-   try await room.enableCameraAndMicrophone()
+   try await room.join(serverUrl: url, token: token, publish: true) // also turns on camera and microphone; viewers: publish: false
    // room.switchCamera(), room.setMicMuted(_:), room.setCameraMuted(_:), room.diagnostics(), room.disconnect()
    ```
    Add `NSCameraUsageDescription` and `NSMicrophoneUsageDescription`.
-4. **Android (Kotlin).** Module `PubfuseSDK` from `https://github.com/andretodman/PubfuseStreamingSDKAndroid`, minSdk 24.
+4. **Android (Kotlin).** Add the repository `https://jitpack.io` and the dependency `com.github.andretodman:streamkit-android:1.0.0` ([source](https://github.com/andretodman/streamkit-android)), minSdk 24.
    ```kotlin
+   import com.pubfuse.streamkit.PFStreamKitRoom
+   import kotlinx.coroutines.flow.first
+   // inside a coroutine on the main thread
    val room = PFStreamKitRoom(context)
    room.connect(serverUrl = url, token = token)
-   room.enableCameraAndMicrophone(frontCamera = true)
+   if (room.state.first { it != "connecting" } == "connected") room.enableCameraAndMicrophone(frontCamera = true)
    // switchCamera(), setMicMuted(), setCameraMuted(), sendData(payload, topic), diagnostics(), disconnect()
    ```
    Request `CAMERA` and `RECORD_AUDIO` at runtime.

@@ -185,6 +185,8 @@ Competitor prices checked December 2026 from their public pricing pages. Side-by
 | 🗂 MCP Registry entry | [`registry/server.json`](registry/server.json) (`com.pubfuse/streamkit`) |
 | 🏢 Pubfuse | [pubfuse.com](https://pubfuse.com) |
 
+**Client SDKs:** [iOS](https://github.com/andretodman/streamkit-ios) · [Android](https://github.com/andretodman/streamkit-android) · [Web](https://streamkit.pubfuse.com/docs#web)
+
 ## Security
 
 - OAuth 2.1 with PKCE, dynamic client registration, 1-hour access tokens, rotating refresh tokens, and replay detection that revokes the grant.

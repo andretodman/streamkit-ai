@@ -23,7 +23,7 @@ Read the integrate skill first: https://streamkit.pubfuse.com/streamkit/skills/s
 | `RoomServiceClient.listRooms/deleteRoom/removeParticipant` | `GET /rooms`, `DELETE /rooms/{room}`, `POST /rooms/{room}/participants/{id}/remove` |
 | Ingress (RTMP/WHIP) | `whipUrl` from the token call (WHIP, OBS 30+) |
 | Egress (room composite) | `POST /rooms/{room}/recording {"action":"start"}` / `stop` |
-| iOS `Room` (LiveKit Swift) | `PFStreamKitRoom` (`PubfuseSDK`) |
+| iOS `Room` (LiveKit Swift) | `PFStreamKitRoom` (`PubfuseStreamKit`) |
 | Android `LiveKit.create(context)` | `PFStreamKitRoom(context)` |
 
 ## Steps
