@@ -56,7 +56,7 @@ Site: https://streamkit.pubfuse.com · Docs: https://streamkit.pubfuse.com/docs 
    // room.switchCamera(), room.setMicMuted(_:), room.setCameraMuted(_:), room.diagnostics(), room.disconnect()
    ```
    Add `NSCameraUsageDescription` and `NSMicrophoneUsageDescription`.
-4. **Android (Kotlin).** Add the repository `https://jitpack.io` and the dependency `com.github.andretodman:streamkit-android:1.0.0` ([source](https://github.com/andretodman/streamkit-android)), minSdk 24.
+4. **Android (Kotlin).** Add the repository `https://jitpack.io` and the dependency `com.github.andretodman:streamkit-android:1.0.1` ([source](https://github.com/andretodman/streamkit-android)), minSdk 24.
    ```kotlin
    import com.pubfuse.streamkit.PFStreamKitRoom
    import kotlinx.coroutines.flow.first
